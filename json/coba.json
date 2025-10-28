@@ -1,0 +1,22 @@
+[
+	{
+		"nama" : "Satrio",
+		"umur" : 20,
+		"NIM" : "12210681",
+		"Lulus" : true,
+		"hoby" : [
+			"coding",
+			"mancing"
+		]
+	},
+	{
+		"nama" : "Satrio",
+		"umur" : 20,
+		"NIM" : "12210681",
+		"Lulus" : true,
+		"hoby" : [
+			"coding",
+			"mancing"
+		]
+	}
+]

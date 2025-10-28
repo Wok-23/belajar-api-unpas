@@ -1,0 +1,18 @@
+JSON (.json)
+
+Penulisan json {"key"=value}=>key harus dibungkus"" untuk value tergantung type data.
+
+JSON di PHP = json_encode() = untuk mengubah aray yang objek kita punya menjadi json & json_decode() = kebalikan dari encode.
+
+JSON di JavaScript = JSON.stringify() = untuk mengubah aray yang objek kita punya menjadi json & JSON.parse() = kebalikan.
+
+CORS (Cross Origin Resource Sharing) = mekanismer yang membuat kita dapat mengakses sebuah resource/data (json dll) dari domain lain. dengan memodifikasi Access-Control-Allow-Origin file .htaccess
+
+PUBLIC API :
+- https://any-api.com/
+- https://github.com/toddmotto/public-apis
+- https://github.com/farizdotid/DAFTAR-...
+
+--
+OMDB API
+http://www.omdbapi.com/
